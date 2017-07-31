@@ -4,10 +4,17 @@
 ## Learning about the Github workflow
 We are now able to edit WordPress sites (DreamWeaver) on a local server (WAMP) and still have access to the Wordpress Editor GUI using Github!
 
-Here are the steps of the Github Workflow (with the ones that confused me/weren't well documented, in more detail)
+###Here are the steps of the Github Workflow (with the ones that confused me/weren't well documented, in more detail)
 See below for everythign up until now (ie. Dreaweaver, Wordpress, and WAMP setup...etc.)
-Install Github Desktop and become member on Github.com
-Create repository on Github.com
+
+-Install Github Desktop and become member on Github.com
+-Create repository on Github.com (name it what you want your file/project to be
+-Create a local place to store your projects
+-Once its created click the green "clone or Download" button and select open in desktop... this will automatically create a connected repository in your local Github
+-Now to immediately test it for our needs we will create a text document, "Hello World", in the repository folder that was just made which is in the local place to store projects
+-You should see it immediately in the local Github
+-Now to get it to show in the remote Github we must create a new branch. I named mine "Hello.World".  Then in local Github under the changes tab in the bottom left corner you need to fill out the summary and Descirption.
+
 
 
 
